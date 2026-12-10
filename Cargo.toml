@@ -28,7 +28,7 @@ actix-http = "3.3"
 actix-rt = "2.6"
 actix-service = "2.0"
 actix-utils = "3.0"
-actix-web = "4.3"
+actix-web = { version = "4.3", default-features = false }
 bytes = "1"
 env_logger = "0.10"
 futures-core = { version = "0.3", features = [] }
